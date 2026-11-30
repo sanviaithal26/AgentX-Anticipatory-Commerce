@@ -1,0 +1,202 @@
+{
+  "dev": {
+    "Agent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 5,
+      "requests_with_wrong_commit": 5,
+      "early_words": 2.5433333333333334,
+      "early_share": 0.1930939561141809,
+      "oracle_share": 0.162917457245496,
+      "searches": 1.1066666666666667,
+      "wasted": 0.10666666666666667,
+      "score": 49.70563736685085
+    },
+    "BalancedAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 4,
+      "requests_with_wrong_commit": 4,
+      "early_words": 1.6366666666666667,
+      "early_share": 0.11922489844326566,
+      "oracle_share": 0.162917457245496,
+      "searches": 1.1066666666666667,
+      "wasted": 0.10666666666666667,
+      "score": 45.60682723992928
+    },
+    "ConsensusAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 2,
+      "requests_with_wrong_commit": 2,
+      "early_words": 1.2733333333333334,
+      "early_share": 0.08789431734565668,
+      "oracle_share": 0.162917457245496,
+      "searches": 1.1066666666666667,
+      "wasted": 0.10666666666666667,
+      "score": 44.39365904073941
+    },
+    "SafeAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.7033333333333334,
+      "early_share": 0.045663563436110215,
+      "oracle_share": 0.162917457245496,
+      "searches": 1.1066666666666667,
+      "wasted": 0.10666666666666667,
+      "score": 42.526480472833285
+    }
+  },
+  "synthetic_check": {
+    "Agent": {
+      "requests": 400,
+      "accuracy": 1.0,
+      "wrong_commits": 85,
+      "requests_with_wrong_commit": 85,
+      "early_words": 1.7575,
+      "early_share": 0.12160252260639258,
+      "oracle_share": null,
+      "searches": 1.1975,
+      "wasted": 0.1975,
+      "score": 25.651151356383558
+    },
+    "BalancedAgent": {
+      "requests": 400,
+      "accuracy": 1.0,
+      "wrong_commits": 15,
+      "requests_with_wrong_commit": 15,
+      "early_words": 1.59,
+      "early_share": 0.10142777057141794,
+      "oracle_share": null,
+      "searches": 1.1975,
+      "wasted": 0.1975,
+      "score": 41.940666234285075
+    },
+    "ConsensusAgent": {
+      "requests": 400,
+      "accuracy": 1.0,
+      "wrong_commits": 1,
+      "requests_with_wrong_commit": 1,
+      "early_words": 1.1,
+      "early_share": 0.0670583227248029,
+      "oracle_share": null,
+      "searches": 1.2025,
+      "wasted": 0.2025,
+      "score": 43.36849936348817
+    },
+    "SafeAgent": {
+      "requests": 400,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.5325,
+      "early_share": 0.032657132802660464,
+      "oracle_share": null,
+      "searches": 1.2,
+      "wasted": 0.2,
+      "score": 41.55942796815963
+    }
+  },
+  "synthetic_holdout": {
+    "Agent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 53,
+      "requests_with_wrong_commit": 53,
+      "early_words": 1.85,
+      "early_share": 0.13074300823875126,
+      "oracle_share": null,
+      "searches": 1.16,
+      "wasted": 0.16,
+      "score": 29.85791382765841
+    },
+    "BalancedAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 15,
+      "requests_with_wrong_commit": 15,
+      "early_words": 1.5433333333333332,
+      "early_share": 0.09914458669412231,
+      "oracle_share": null,
+      "searches": 1.1566666666666667,
+      "wasted": 0.15666666666666668,
+      "score": 40.63534186831401
+    },
+    "ConsensusAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.9966666666666667,
+      "early_share": 0.06223978263451947,
+      "oracle_share": null,
+      "searches": 1.17,
+      "wasted": 0.17,
+      "score": 43.39438695807117
+    },
+    "SafeAgent": {
+      "requests": 300,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.42333333333333334,
+      "early_share": 0.026793631763833002,
+      "oracle_share": null,
+      "searches": 1.18,
+      "wasted": 0.18,
+      "score": 41.24761790582998
+    }
+  },
+  "stress": {
+    "Agent": {
+      "requests": 100,
+      "accuracy": 1.0,
+      "wrong_commits": 49,
+      "requests_with_wrong_commit": 49,
+      "early_words": 2.09,
+      "early_share": 0.13511207213838794,
+      "oracle_share": null,
+      "searches": 1.27,
+      "wasted": 0.27,
+      "score": -1.433275671696723
+    },
+    "BalancedAgent": {
+      "requests": 100,
+      "accuracy": 1.0,
+      "wrong_commits": 1,
+      "requests_with_wrong_commit": 1,
+      "early_words": 0.66,
+      "early_share": 0.04064616755793226,
+      "oracle_share": null,
+      "searches": 1.27,
+      "wasted": 0.27,
+      "score": 40.898770053475936
+    },
+    "ConsensusAgent": {
+      "requests": 100,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.73,
+      "early_share": 0.04405334861217214,
+      "oracle_share": null,
+      "searches": 1.27,
+      "wasted": 0.27,
+      "score": 42.10320091673033
+    },
+    "SafeAgent": {
+      "requests": 100,
+      "accuracy": 1.0,
+      "wrong_commits": 0,
+      "requests_with_wrong_commit": 0,
+      "early_words": 0.0,
+      "early_share": 0.0,
+      "oracle_share": null,
+      "searches": 1.27,
+      "wasted": 0.27,
+      "score": 39.46
+    }
+  }
+}

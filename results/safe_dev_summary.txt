@@ -1,0 +1,19 @@
+agent               agent_final.py:SafeAgent
+requests            300   (dev.jsonl)
+accuracy            1.000   (baseline 0.527)
+wrong commits       0 in 0 requests
+earliness           0.70 words before the end (4.6% of the request, best possible 16.3%)
+searches/request    1.11   (wasted 0.11)
+latency             0.19 ms/word, p95 0.78 ms
+SCORE               42.5   (baseline 20.0)
+
+by tag              n    accuracy  wrong  earliness  score
+  code_mixed          25    1.000      0      8.8%    45.1
+  correction          55    1.000      0      8.0%    44.0
+  late_constraint     50    1.000      0      5.5%    43.2
+  plain              177    1.000      0      3.0%    41.8
+
+filters you reported at the last word, vs the gold ones (300 requests):
+  category 1.00  colour 1.00  size 1.00  brand 1.00  max_price 1.00
+
+per-request results: results/safe_dev.jsonl

@@ -1,0 +1,22 @@
+fold 0 50.013160729879004
+fold 1 50.611749215696584
+fold 2 43.75994829903498
+fold 3 47.03906355082826
+fold 4 48.72033800094104
+CV {"requests": 300, "accuracy": 1.0, "wrong_commits": 9, "requests_with_wrong_commit": 9, "early_words": 2.4633333333333334, "early_share": 0.18736975487682178, "oracle_share": 0.162917457245496, "searches": 1.1066666666666667, "wasted": 0.10666666666666667, "score": 48.028851959275976}
+dev Agent 49.71 5
+dev BalancedAgent 45.61 4
+dev ConsensusAgent 44.39 2
+dev SafeAgent 42.53 0
+synthetic_check Agent 25.65 85
+synthetic_check BalancedAgent 41.94 15
+synthetic_check ConsensusAgent 43.37 1
+synthetic_check SafeAgent 41.56 0
+synthetic_holdout Agent 29.86 53
+synthetic_holdout BalancedAgent 40.64 15
+synthetic_holdout ConsensusAgent 43.39 0
+synthetic_holdout SafeAgent 41.25 0
+stress Agent -1.43 49
+stress BalancedAgent 40.9 1
+stress ConsensusAgent 42.1 0
+stress SafeAgent 39.46 0
